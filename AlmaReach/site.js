@@ -24,7 +24,7 @@ if (burger && menu) {
 // Highlight the current page in the nav
 const page = location.pathname.split("/").pop().replace(".html", "") || "index";
 document.querySelectorAll(".desktop-nav a, .menu-links a").forEach(link => {
-  const target = link.getAttribute("href").split("#")[0].replace(".html", "");
+  const target = link.getAttribute("href").split("#")[0].replace(".html", "").replace(/^\//, "") || "index";
   if (target === page && !link.getAttribute("href").includes("#")) {
     link.classList.add("current");
   }

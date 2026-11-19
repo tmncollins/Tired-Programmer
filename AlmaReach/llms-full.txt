@@ -1,0 +1,915 @@
+# AlmaReach: full site text
+
+> The text of every page on https://almareach.co.uk, as Markdown, for AI assistants and agents. A shorter overview is at https://almareach.co.uk/llms.txt. The example profiles and the demo video on the site use synthetic data and are not included here.
+
+---
+
+# Home
+
+Source: https://almareach.co.uk/
+
+## Alumni Intelligence at Scale
+
+Specialist research, at a scale and depth no in-house team can match. Our AI-powered, human-inspired system works as an expert researcher would: searching, cross-checking and weighing evidence, and grounding every estimate in empirical results.
+
+### Our Services
+
+#### Profile Enrichment & Rating
+
+You provide us with anything that identifies a person: a name and organisation, an email address, a LinkedIn profile, or any other anchor. From that, we build a profile based on what we find. This can include current role and career history, directorships, trusteeships and philanthropic activity. Each person is then rated for giving capacity, a recommended first ask, and more, with an identity-confidence score and every source cited.
+
+**Best for:** in-depth wealth screening, major gift prospecting, briefing notes. [Pricing](https://almareach.co.uk/pricing#service-01)
+
+#### List & Database Creation
+
+We research new prospects for you, suited to your institutional needs. For example, Directors, Board Members and Partners at companies or institutions you have worked with, or people drawn from other sources to match your needs. We can also enrich and rate each person using Service 01.
+
+**Best for:** building new prospect lists, reconnecting with corporate partners and sponsors, and (re)building an alumni database that has been neglected. [Pricing](https://almareach.co.uk/pricing#service-02)
+
+#### Cross-Referencing
+
+We match and cross-reference people across separate lists and systems, such as event lists, CRM exports and external datasets. Fuzzy name matching handles records in different formats, nicknames, maiden names, typos and missing fields, then each match is confirmed as the same individual, so duplicates are resolved and your records join up.
+
+**Best for:** merging databases, removing duplicates, and matching outside lists against your database (e.g. Rich Lists, Honours). [Pricing](https://almareach.co.uk/pricing#service-03)
+
+#### Basic Wealth Screening
+
+A quick, light-touch screen of whole databases. We search for your individuals across a smaller set of aggregated sources, including Companies House and other ownership directories, to identify which of them appear there. This does not result in a rating for each person, and is in much less depth than Service 01, but it shows your team where to look first. It is an identification tool.
+
+**Best for:** finding some new prospects across your whole alumni or supporter base. [Pricing](https://almareach.co.uk/pricing#service-04)
+
+#### Custom
+
+Research shaped around a specific question, such as a campaign, a region, a sector or an event guest list. Tell us what you need and we'll scope it with you.
+
+**Best for:** one-off projects that don't fit a standard service. Scope a project
+
+### Tailored Solutions
+
+#### Built for Fundraising Teams
+
+- Major & planned giving prospect identification
+- Wealth screening and donor segmentation
+- Board, volunteer & ambassador identification
+- Donor due diligence
+
+#### Built for Development Teams
+
+- Major & planned giving prospect identification
+- Campaign readiness & feasibility studies
+- Alumni engagement and reactivation
+- Clearly explained insights
+
+#### Built for Alumni Teams
+
+- Detailed career histories
+- Honours, awards, and notable achievements
+- Professional relationship networks
+- Company directorships and charity trusteeships
+
+### From First Conversation to Results
+
+01
+
+##### Tell Us What You Need
+
+Get in touch, or book a call.
+
+02
+
+##### Proposal of Work
+
+Scope, timeline and price, for you to review.
+
+03
+
+##### Optional Trial
+
+Test our system on a sample of your data.
+
+04
+
+##### Full Run
+
+We complete the full project and return results.
+
+05
+
+##### Results & Walkthrough
+
+We deliver the results and talk you through them.
+
+### A Batch Enrichment, Start to Finish
+
+Upload a list, watch every profile build in real time, then review the results and open a full, sourced brief for anyone on the list.
+
+**Synthetic data.** This demonstration uses invented records: every person, organisation and figure shown is fictional.
+
+### Our Tools
+
+Select a tool to see what it covers.
+
+#### Data Enrichment
+
+We enrich alumni records using publicly available professional, education, and geographic sources. Every claim is tagged with its source for full transparency.
+
+- Current employment information
+- Detailed career history
+- Geographic location updates
+- Education and professional qualifications
+- Trusteeships, company directorships, and board memberships
+- Awards and honours
+
+#### Giving Insights
+
+We provide analytics using our bespoke predictive models.
+
+- Giving capacity estimation
+- Wealth breakdown by type
+- Campaign prioritisation
+
+#### Future Leaders
+
+We identify alumni demonstrating exceptional career momentum.
+
+- Promotion tracking
+- Future seniority prediction
+- Industry influence indicators
+
+#### Holistic Reports
+
+We provide executive-ready reporting tailored for development teams.
+
+- Individual alumnus profiles
+- Alumni overview reports
+- Visual charts for geographic distribution, job sectors, and qualifications.
+
+#### Mentor Insights
+
+We find suitable mentors, speakers, and panel members.
+
+- Industry expertise matching
+- Location-based recommendations
+- Event panel suggestions
+- Identify successful entrepreneurs
+
+#### Alumni Connections
+
+We identify professional connections and networks among your alumni using our proprietary models.
+
+- Current shared employer and roles
+- Historic shared employer and job sectors
+- Studied at the same institutions or courses
+
+#### List Matching
+
+We provide up-to-date cross-referencing of alumni against published lists.
+
+- Rich lists
+- Honours and awards
+- Industry leaders
+- 30 under 30
+- Updates every month
+
+#### Due Diligence
+
+Identify potential reputational concerns before engagement.
+
+- Media and public records monitoring
+- Risk flagging
+- Transparent source references
+
+#### Public Data, Processed Under Lawful Basis
+
+Everything we gather comes from publicly available sources, and every finding is cited. Processing is only ever conducted under documented lawful basis from our clients with appropriate safeguards in place. [Privacy](https://almareach.co.uk/gdpr)
+
+#### Clear, Published Pricing
+
+Prices for every service are set out on our pricing page, with banded rates that fall as your project grows, and an optional trial on a sample of your own data. [See pricing](https://almareach.co.uk/pricing)
+
+---
+
+# Pricing
+
+Source: https://almareach.co.uk/pricing
+
+## Clear Prices for Every Service
+
+Banded rates that fall as your project grows, fixed prices where the work is fixed, and a proposal of work for anything custom. Trials and subscriptions are available for every service.
+
+### A Steady Flow of Researched Prospects
+
+A fixed number of people researched and rated every month, at a size your team can act on. Use it as a long-term prospect identification and research tool, built into your team’s routine.
+
+##### Manageable batches
+
+A steady number of researched prospects, sized to what your team can follow up.
+
+##### Built into your routine
+
+Research arrives on a regular cycle, as part of how the team plans its work.
+
+##### Always current
+
+Your pipeline is refreshed all year, rather than ageing after one exercise.
+
+##### Predictable cost
+
+One fixed monthly payment, budgeted in advance.
+
+250
+
+people per month
+
+**£400** / month
+
+£1.60 per person
+
+Includes
+
+- A readable spreadsheet of results
+- Research profile for each person
+- Wealth and giving-capacity rating for each person found
+- Recommended first ask
+- Top prospects highlighted
+- Quarterly review call
+
+Most popular
+
+500
+
+people per month
+
+**£750** / month
+
+£1.50 per person
+
+Includes
+
+- A readable spreadsheet of results
+- Research profile for each person
+- Wealth and giving-capacity rating for each person found
+- Recommended first ask
+- Top prospects highlighted
+- Quarterly review call
+- Identification of promising future prospects
+- Quarterly matching against key lists (Honours, Rich Lists and more)
+
+1,000
+
+people per month
+
+**£1,100** / month
+
+£1.10 per person
+
+Includes
+
+- A readable spreadsheet of results
+- Research profile for each person
+- Wealth and giving-capacity rating for each person found
+- Recommended first ask
+- Top prospects highlighted
+- Quarterly review call
+- Identification of promising future prospects
+- Quarterly matching against key lists (Honours, Rich Lists and more)
+
+Monthly prices are discounted from our standard Service 01 volume rates.
+
+Terms and conditions apply. A minimum spend applies to all packages.
+
+10% off
+
+#### Stay 12 Months, Save 10%
+
+After 12 months, your monthly price drops by 10%, for as long as you stay with us.
+
+#### Profile Enrichment & Rating
+
+| Volume | Price |
+|---|---|
+| First 100 people | £3.00 per person |
+| 101–500 people | £2.00 per person |
+| 501–8,000 people | £1.50 per person |
+| 8,001–30,000 people | £1.25 per person |
+| 30,000+ people | £1.10 per person |
+
+#### List & Database Creation
+
+| Volume | Price |
+|---|---|
+| Discovery: directors / trustees | £5.00 per company |
+| Discovery: board members Advisory & non-executive | £5.00 per company |
+| Discovery: other partners | £5.00 per company |
+| Discovery: other individuals | £0.50 per person |
+| Enrichment and rating | At Service 01 rates |
+
+#### Cross-Referencing
+
+Size of your database
+| List size | Up to 10K | 10K–100K | 100K+ |
+|---|---|---|---|
+| Up to 250 | £125 | £250 | £375 |
+| 251–1,000 | £500 | £1,000 | £1,500 |
+| 1,001–5,000 | £1,000 | £2,000 | £4,000 |
+
+#### Basic Wealth Screening
+
+| Volume | Price |
+|---|---|
+| First 500 records | £1.00 per record |
+| 501–8,000 records | £0.90 per record |
+| 8,001–30,000 records | £0.65 per record |
+| 30,000+ records | £0.50 per record |
+
+#### Custom
+
+Research shaped around a specific question. Scoped with you and priced in a proposal of work. [Tell us what you need](https://almareach.co.uk/#contact)
+
+### Trials, Subscriptions & Agreements
+
+#### Trial
+
+Available for every service. For Profile Enrichment & Rating, we recommend 100–500 names, so you see results on your own data first. Part of the trial cost is then credited against any further enrichment. Details are set out in our ‘Data Enrichment Trial’ document.
+
+#### Subscriptions
+
+A fixed number of people researched and rated every month, at discounted rates. See Monthly Research Packages above.
+
+#### Longer-Term Agreements
+
+Potential discounts in exchange for exclusivity and a minimum spend over a set period.
+
+#### Have a Specific Project in Mind?
+
+Get in touch and tell us what you need. We'll put together a proposal of work setting out the scope, timeline and price. [Get in touch](https://almareach.co.uk/#contact)
+
+---
+
+# About
+
+Source: https://almareach.co.uk/about
+
+## Trusted Intelligence for Development & Alumni Relations
+
+AlmaReach partners with a range of institutions to deliver transparent analytics, ethical data enrichment, and strategic insight that strengthens fundraising and engagement.
+
+We are redefining how development teams access and use institutional intelligence.
+
+By harnessing cutting-edge technology, we automate data retrieval and analysis at a scale and depth never before possible. Our platform draws from diverse data sources to transform limited, fragmented information into clear, strategic insight.
+
+The result: development teams equipped with unprecedented visibility, sharper strategy, and the confidence to pursue fundraising opportunities with clarity and conviction.
+
+### Born Out of Frustration and Conviction
+
+#### Strategy Held Back by Data
+
+Working inside Development Offices, we saw firsthand how ambitious fundraising strategies were being held back by one persistent constraint: incomplete, outdated, and fragmented data.
+
+**Out of Date** Employment records were years out of date.
+
+**Out of Sight** Alumni had moved industries, founded companies and risen into leadership roles, yet none of it was reflected in the data.
+
+**Out of Reach** Routine prospecting tasks became hours of manual detective work.
+
+#### Extraordinary People, Flying Under the Radar
+
+Entire cohorts of alumni were effectively invisible. Not because anyone had failed, but because at an institutional scale, tracking tens or hundreds of thousands of individuals manually is simply impossible. Even the most skilled researchers cannot keep pace with the speed of modern careers.
+
+Without comprehensive current data, critical opportunities were missed. Major gift prospects went unidentified. Potential mentors remained undiscovered. Alumni networks appeared smaller and less dynamic than they truly were.
+
+#### We Kept Asking a Simple Question
+Why can’t we do better?
+
+We searched for a solution. None existed.
+
+#### So We Built One
+
+Today, Development teams are navigating increasingly complex campaigns whilst relying on fragmented enrichment tools, static datasets, and opaque scoring systems. AlmaReach replaces that patchwork approach with a unified, automated platform powered by AI.
+
+**AlmaReach isn’t just another tool, it’s a new foundation for institutional intelligence.**
+
+### How We Research
+
+01
+
+##### Search
+
+Starting from any anchor you give us, such as a name and organisation, an email address or a LinkedIn profile, we search accessible public sources.
+
+02
+
+##### Cross-Check
+
+Key facts are cross-referenced across a diverse array of sources, and every profile carries an identity-confidence score.
+
+03
+
+##### Weigh the Evidence
+
+Findings are weighed as a specialist researcher would weigh them, before any rating or recommendation is made.
+
+04
+
+##### Ground & Cite
+
+Every estimate is grounded in empirical results, and every claim is given with its source.
+
+### What Distinguishes AlmaReach
+
+#### Scale
+
+Unlike manual researchers, we use modern automation tools to provide enriched profiles and insights for many thousands of alumni, ensuring that no stone goes unturned in the Advancement pipeline.
+
+#### Transparency
+
+All scoring frameworks and modelling approaches are clearly documented. With no black-box outputs, institutions can interpret exactly what our outputs mean for their fundraising efforts.
+
+#### Privacy
+
+We hold ourselves to the highest standards regarding data sharing and privacy. No processing is ever conducted without documented lawful basis. Security is paramount. See our [Privacy Policy](https://almareach.co.uk/gdpr)
+
+#### Evidence
+
+Every claim comes from accessible public sources, and citations are always given, so your team can check any finding for itself.
+
+### The People Behind AlmaReach
+
+#### Guy Semple
+
+Co-Founder
+
+Guy Semple is an Economics graduate of the University of Cambridge who has worked within its Development Offices both during and after his studies. Experiencing the operational realities of alumni relations and fundraising firsthand, he saw how limited, outdated data constrained strategic potential. At the same time, his background in web-based data retrieval, automation, and text analysis positioned him to approach those challenges differently. [LinkedIn →](https://www.linkedin.com/in/guy-semple-bb0042270/)
+
+#### Toby Collins
+
+Co-Founder
+
+Toby is a Chemistry Masters student at the University of Cambridge. With a background in data analysis and computational modelling, he leads the development of predictive analytics that are clear and explainable to turn complex alumni data into actionable insights. His work supports smarter engagement strategies and data-led decision-making for our clients, considering not only current information but also future opportunities. [LinkedIn →](https://www.linkedin.com/in/toby-mn-collins/)
+
+### See It on Your Own Data
+
+An optional trial lets you test our system on a sample of your data before a full run.
+
+---
+
+# Data Privacy & GDPR
+
+Source: https://almareach.co.uk/gdpr
+
+## Data Sharing & Privacy
+
+AlmaReach is built with privacy, transparency, and institutional trust at its core. We design our data enrichment and analysis processes to align with GDPR principles and best practices for ethical data use.
+
+### No Personal Data Stored After Processing
+
+AlmaReach does **not retain personal data** after enrichment or analysis is completed. Data provided by our clients is processed securely for the sole purpose of delivering agreed insights and is then permanently deleted in accordance with strict data minimization principles.
+
+### Publicly Available Information Only
+
+All enrichment performed by AlmaReach relies exclusively on **publicly available information**. We do not use private databases, scraped credentials, or restricted-access sources.
+
+### Transparent Sources & Explainable Analysis
+
+We believe institutions should understand how insights are created. For this reason:
+
+- All data sources used for enrichment are documented and disclosed
+- Analytical methods and scoring logic are clearly explained
+- No opaque or unexplainable “black-box” decision-making is used
+
+### Privacy and AI Policies
+
+Please see our full Privacy Policy and AI Policy on how we handle data and AI in our processes. These are frequently reviewed and updated to ensure we maintain the highest standards of data ethics and compliance. If these are amended in any way, we will notify our current clients directly and update the policies on our website.
+
+[Read Our Privacy Policy](https://almareach.co.uk/assets/documents/privacy-policy.pdf) [Read Our AI Policy](https://almareach.co.uk/assets/documents/ai-policy.pdf)
+
+### Your Rights Under GDPR
+
+We act as a Data Processor, working under the directions of our client institutions. Under GDPR, individuals have the right to revoke permission for data enrichment and processing. Please contact your relevant institutions to request the removal of your data. We then cease any processing of an individual's data on their request. Contact [privacy@almareach.co.uk](mailto:privacy@almareach.co.uk) for more information.
+
+---
+
+# Frequently Asked Questions
+
+Source: https://almareach.co.uk/faq
+
+## Frequently Asked Questions
+
+Answers to common questions about AlmaReach, our data sources, analytics, and compliance practices.
+
+If you still have questions after reading through this section, please don't hesitate to get in touch at [support@almareach.co.uk](mailto:support@almareach.co.uk). We're always happy to chat about our approach and how we can support your institution.
+
+### Data Enrichment
+
+#### What kind of data does AlmaReach use?
+
+We only use publicly available information that could be accessed by a manual researcher. This includes public webpages and search results, national registries such as Companies House and the Charity Commission, and official professional registries.
+
+We never access private databases, restricted systems, or credential-protected content. We do not use any data that is not publicly available, and we do not use any data that would require special access or permissions to obtain.
+
+#### What information can AlmaReach provide?
+
+We provide a full profile for all alumni, including all relevant information found on:
+
+- Current employment information
+- Career history
+- Company directorships and charity trusteeships
+- Honours and titles
+- Notable achievements
+- Due diligence risks
+
+We then use proprietary models to provide estimates of income, wealth and giving capacity, as well as an estimate of likely career seniority and progression over the medium-term.
+
+We also offer a range of other services, such as bespoke analytics, mentoring allocation, and deep due diligence research.
+
+#### What does data enrichment mean in practice?
+
+To us, data enrichment involves supplementing existing alumni records with information which will inform and assist Development Offices in a range of activities. We believe in making life as easy as possible for fundraising campaigns and alumni relations.
+
+This involves several stages:
+
+- We start with a basic alumni record provided by the institution, including such info as name, subject, graduation year, etc.
+- We then use this information to search for relevant data across a wide range of public sources.
+- A custom identity resolution engine is applied to ensure any information kept refers to the alum in question.
+- Finally, we distill the key points of the information retrieved and compile a full profile, along with a bibliography of data sources used.
+
+#### Can we trust your data?
+
+We have carefully designed and tested our system to maximise accuracy and minimise the risk of false positives. However, as with any statistical tool, AI-generated outputs cannot be guaranteed to be entirely correct.
+
+That is why we provide full source references for the information we supply, allowing findings to be easily checked and verified manually. We always recommend appropriate human oversight and verification before any information is relied upon.
+
+For further details about our testing methodology and accuracy results, please get in touch.
+
+### Analysis & Reports
+
+#### What analytics can you provide?
+
+We are always developing further analytics, and we are happy to discuss and tailor our work to the specific needs of your institution. However, our core analytics include:
+
+- Wealth and income estimates
+- Giving capacity estimates
+- Medium-term career trajectory estimates
+- Custom segmentation and scoring frameworks
+
+Please do get in touch if you have further specific needs or ideas for analytics that would be useful.
+
+#### Are your analytics explainable?
+
+Yes, absolutely. All data passed into our models is fully disclosed and any scoring frameworks or modelling approaches are clearly documented and justified. We do not rely on opaque or black-box decision-making. Unlike other providers of rating services, our outputs are clearly interpretable, rather than just confusing numbers on a page.
+
+#### What kind of outputs do institutions receive?
+
+We are flexible in tailoring our output to the specific needs of the organisation at hand. We generally provide a range of scored datasets, segmentation files, summary reports, and interpretative guidance outlining how to use our work to support development and alumni engagement decisions.
+
+### Pricing
+
+#### How is AlmaReach priced?
+
+Pricing is based on project scope, data volume, and analytical depth. In addition to our core data enrichment and analytics services, we also offer a range of bespoke services, such as deep-dive research, mentoring allocation, and custom reporting, which are each priced separately.
+
+We believe in simple, scalable pricing without any hidden fees.
+
+Please see our Pricing page for more information, and don't hesitate to get in touch if you have any specific questions about pricing or would like a quote.
+
+#### Are there long-term contracts?
+
+Whilst we recommend our clients subscribe on an annual basis, no long-term commitment is required. Institutions have the flexibility to engage AlmaReach on a project or periodic basis. However, an annual subscription ensures our clients have the most up-to-date information and analysis.
+
+### Data Privacy
+
+#### Do you store personal data?
+
+No. AlmaReach does not retain any personal alumni data after enrichment and analysis are complete. All relevant material is passed on to the client institution, and then deleted from our systems. We adhere strictly to best practice in GDPR and data minimisation. Please see our privacy page for our complete Privacy Policy.
+
+#### Can individuals opt out of data enrichment or processing?
+
+Yes. In line with GDPR, individuals may request blocking of data enrichment or processing at any time, and any such requests are handled promptly. This includes requests for data blocking we receive from client institutions on behalf of alumni. Please see our privacy page for more information.
+
+#### Do individuals know that AlmaReach is processing their personal data?
+
+All work undertaken by AlmaReach is conducted on behalf of our clients and only under a documented lawful basis for processing.
+
+Our clients act as the data controllers and are responsible for determining and documenting the appropriate lawful basis for processing. This includes ensuring that their privacy policies and notices adequately explain how individuals' personal information may be used. Our clients are also required to have appropriate procedures in place to enable individuals to exercise their data protection rights, including the ability to opt out of relevant research and profiling activities.
+
+Please see our privacy page for more information.
+
+#### Is personal data used to train Artificial Intelligence models?
+
+No. Our use of AI is restricted to tasks that would be unfeasible without such tools. All our models are pre-trained and we use premium APIs with training turned-off. Please consult our Privacy Policy and AI Policy on our privacy page for more information.
+
+---
+
+# Blog
+
+Source: https://almareach.co.uk/blog
+
+## Research Tools: Inside AlmaReach
+
+In these posts we address the actual mechanics, and valid concerns, underlying the automation of alumni research, and put some key misconceptions to rest.
+
+### Research Tools: Inside AlmaReach #1 — Alumni Connections & Network Mapping
+
+Link: https://almareach.co.uk/blog#inside-almareach-1
+
+Most alumni networks are far more interconnected than they appear on the surface. The challenge: many of those relationships are invisible.
+
+Shared employers, overlapping career paths, industry affiliations, and educational journeys can create powerful and long-lasting relationships between alumni, but identifying them manually across thousands of records is almost impossible.
+
+Our *Alumni Connections & Network Mapping* tool was built to reveal those hidden networks.
+
+By analysing factors such as career history, volunteering activity, job sector experience, and education history, our tool identifies professional connections and relationship pathways across an institution's alumni community.
+
+The result: a richer understanding of connections at the individual level, and of influential networks that already exist.
+• Identify potential warm introductions to prospects
+• Understand influence within industries and organisations
+• Discover highly connected alumni who may act as mentors or volunteers
+• Support campaign planning and peer-to-peer fundraising strategies
+
+For institutions with large and globally dispersed alumni populations, these insights can transform the efficacy of engagement and fundraising strategy.
+
+### Research Tools: Inside AlmaReach #2 — Real-Time List Searches
+
+Link: https://almareach.co.uk/blog#inside-almareach-2
+
+Important alumni achievements are announced every day.
+
+Honours are awarded, rich lists published, industry rankings updated, major appointments announced, awards won, businesses sold, and more...
+
+The challenge is keeping track of it all.
+
+For Development teams managing thousands, or even hundreds of thousands, of alumni records, manually monitoring these sources is simply not practical.
+
+Our *Real-Time List Searches* tool was built to automate that process.
+
+Our system cross-references whole sets of alumni records against newly published sources, helping institutions identify individuals who appear in:
+• Rich lists and wealth rankings
+• National honours and recognition announcements
+• Industry awards and professional distinctions
+• Leadership appointments and board positions
+• Entrepreneurial success stories and notable exits
+
+Rather than relying on periodic manual reviews, the tool enables ongoing identification of alumni achievements as soon as they emerge.
+
+In a world where new information is published every day, up-to-date intelligence can create opportunities for engagement and celebration that would otherwise be missed.
+
+### Research Tools: Inside AlmaReach #3 — Alumni Mentors
+
+Link: https://almareach.co.uk/blog#inside-almareach-3
+
+Strong alumni communities create opportunities that extend far beyond fundraising: mentoring, careers support, guest speakers, and networking have become increasingly important to the student experience.
+
+The challenge is identifying the right alumni for the right opportunities.
+
+For institutions with large alumni communities, manually searching for individuals with the relevant expertise, location or experience can be time-consuming and often means missing valuable connections.
+
+At **AlmaReach**, we make those connections easier.
+
+By combining our alumni intelligence with advanced search and matching capabilities, we help institutions identify alumni who are well suited to opportunities such as:
+• Mentoring current students
+• Industry expertise matching
+• Location-based recommendations for regional events
+• Guest speakers and event panel suggestions
+• Successful entrepreneurs and founders who can share their experiences
+
+Rather than relying on existing networks or self-nominated volunteers, our tools help uncover those alumni who can contribute their knowledge, experience, and professional networks to support students.
+
+As alumni engagement continues to evolve, better intelligence helps institutions create more meaningful connections between graduates and the next generation of students.
+
+### Research Tools: Inside AlmaReach #4 — Honours, Awards, & Rising Stars
+
+Link: https://almareach.co.uk/blog#inside-almareach-4
+
+Alumni achievements are a reflection of an institution’s impact. From national honours and professional awards to major career milestones, the accomplishments of alumni demonstrate the influence of an institution’s teaching and community.
+
+For those with large alumni communities, manually tracking honours, awards, and career progression can become difficult. Important milestones may go unnoticed and rising talent may not be identified until they are already well established.
+
+At **AlmaReach**, we want to help institutions uncover those stories earlier by identifying:
+• Alumni who have received notable honours, awards, and professional recognition
+• Graduates achieving significant milestones across their careers
+• Emerging leaders who are progressing rapidly towards senior roles
+
+Recognition matters; celebrating alumni achievements strengthens institutional reputation, showcasing the impact of an institution’s community.
+
+But honours and awards are only part of the picture.
+
+By analysing career progression, we help institutions identify the alumni who are likely to become the leaders of tomorrow: those moving quickly through their industries and building the networks and expertise that will shape the future.
+
+Rather than relying on alumni feedback and existing relationships, our tools uncover high-achieving alumni who may otherwise remain hidden within large datasets.
+
+As alumni networks continue to grow, better intelligence helps institutions recognise success, celebrate achievement, and build meaningful relationships with the people shaping the future.
+
+### Research Tools: Inside AlmaReach #5 — Major Gift Prospects
+
+Link: https://almareach.co.uk/blog#inside-almareach-5
+
+Understanding your alumni is far deeper than just rating current giving potential, and that’s where most enrichment and identification tools fall down.
+
+That being said, having a clear estimate of capacity is a key, immediate indicator for fundraisers.
+
+Many institutions still rely on fragmented data and rudimentary wealth indicators to identify prospects. But a screening based on limited reservoirs of wealth is at best incomplete, and at worst inaccurate.
+
+Our system builds on our data enrichment process, using a “wealth” of data points to identify those who may have the capacity and the inclination to make a (possibly transformational) gift, with the sources to back it up.
+
+Here are just a few of the points we use to estimate capacity:
+• Likely current salary
+• Historic salary
+• Company ownership
+• Other large asset holdings
+
+A more nuanced assessment of capacity and potential allows Development teams to focus time and resources where they are likely to have the greatest impact.
+
+*These estimates do not come from a black box.*
+
+Upon identification of a possible prospect through our wealth screening, the fundraiser will see the corpus of information and sources that went into constructing this analysis, and can use that to inform next steps.
+
+### Development Research: AI Demystified
+
+In these posts we address the actual mechanics, and valid concerns, underlying the automation of alumni research, and put some key misconceptions to rest.
+
+### Development Research: AI Demystified #1 — Model Training (or Lack Thereof)
+
+Link: https://almareach.co.uk/blog#ai-demystified-1
+
+When people hear that AI is being used in a system, one question tends to come up very quickly: *“Is our data being used to train the model?”*
+
+For Development teams working with sensitive alumni information, the answer needs to be clear: **No**.
+
+At **AlmaReach** the rule is simple: client data is never used for model training.
+
+This applies in two directions. First, third-party LLM providers are never permitted to train on client data processed through our systems. The information used in research tasks is handled strictly for that task alone. Second, we do not use client data to train our own internal models. Even when building bespoke tools and automation, training datasets are kept entirely separate from any client information.
+
+*Why does this matter?*
+
+We want to ensure that our clients’ data remains their data. Personal data must never be absorbed into external AI systems. This prevents potential downstream exposure, safeguarding information from appearing in unrelated outputs or future model behaviour. We have clear boundaries for what data can and cannot be used for training material.
+
+AI tools should process research tasks without turning institutional data into fuel for future models.
+
+### Development Research: AI Demystified #2 — Web Access & Tool Use
+
+Link: https://almareach.co.uk/blog#ai-demystified-2
+
+Modern AI systems are increasingly being given direct access to the internet. In theory, this allows models to search the web, pull information from external sources, and incorporate it into their responses in real time. Whilst powerful, this approach also raises an obvious issue:
+
+*Who is actually in control of what the AI is doing?*
+
+At **AlmaReach**, we take a different approach. Our LLMs never have independent web access. They cannot freely browse, search, or interact with external sources on their own. Instead, all web and directory searches are handled through controlled tools that we manage directly. When the system needs information, it requests the use of a specific tool, and that request is handled within our own controlled environment.
+
+This gives us two important safeguards.
+
+First, we control exactly where information is sourced. Searches and data retrieval happen through predefined pipelines rather than open-ended browsing.
+
+Second, every tool interaction is recorded. Each time the system performs a search or accesses a dataset, that action is logged, providing a clear record of how information was gathered. These sources are cross-referenced for identity resolution and are provided to our clients to ensure transparency.
+
+For Development research, oversight matters. Automation can accelerate work dramatically, but the underlying research process should remain transparent and controlled.
+
+### Development Research: AI Demystified #3 — Chat History & Prompt Context
+
+Link: https://almareach.co.uk/blog#ai-demystified-3
+
+One of the most common concerns we hear about AI is simple: *“If we use it, where does our data actually go?”*
+
+It’s a fair question, especially for Development teams working with sensitive alumni information.
+
+At **AlmaReach**, our approach is carefully designed around a simple principle: no persistent chat history.
+
+Each AI task in our system operates with fresh context every time. That means:
+• No conversations are stored
+• No ongoing chat histories are retained
+• No internal data accumulates over time
+
+Instead, when the system performs a task, it is given only the specific information required for that single operation. Once the task is complete, the context disappears.
+
+*Why does this matter?*
+
+First, this approach improves accuracy as each task is tightly scoped with clear instructions, reducing drift or confusion from long histories. Second, this gives us stronger privacy controls; without stored conversations, there is no growing archive of sensitive prompts or outputs. Third, we ensure transparency for our clients as every AI interaction is discrete, auditable, and purpose-limited.
+
+For Development teams, this approach reflects a broader principle we believe in: AI should support and accelerate research, not replace the judgement and expertise behind it.
+
+### Development Research: AI Demystified #4 — Choosing a Model Provider
+
+Link: https://almareach.co.uk/blog#ai-demystified-4
+
+When organisations begin integrating AI into their workflows, one of the first questions is simple: which model should we actually use? In practice, the decision comes down to three core considerations:
+
+*Trustworthiness*
+
+Before anything else, an AI provider must meet strict standards around privacy and data handling. If a provider cannot clearly explain how prompts are handled, whether any data is stored, or whether information may be used for training, then it simply isn’t suitable for working with sensitive alumni information. Any AI integrated into the Development research process must operate within clear and accountable boundaries.
+
+*Effectiveness*
+
+AI models also need to perform reliably on the tasks they are given. That means accurately interpreting instructions, extracting relevant information, and producing consistent outputs at scale. Different models perform better on different types of tasks, which is why careful testing against real research workflows is essential.
+
+*Control*
+
+Organisations need to retain control over how AI is used within their systems. This includes deciding when a model is used and what information and tools it can access. AI should operate as a component within a structured workflow, not as an absolute decision-maker.
+
+At **AlmaReach**, we continuously evaluate every model provider against these three criteria. If our current provider fails to meet our high standards, we will replace them with a more suitable choice. Please read our AI Policy on our website to see which models we are currently using in our workflow.
+
+### Development Research: AI Demystified #5 — Generative vs Discriminative AI
+
+Link: https://almareach.co.uk/blog#ai-demystified-5
+
+Much of the public conversation around AI focuses on ‘generative AI’, i.e. models that are designed to create new content (text, images, videos, etc.) based on user prompts.
+
+For some use cases this is extremely powerful, but in Development research, generation is not the goal… accuracy is.
+
+At **AlmaReach**, our AI systems are deliberately designed to be discriminative rather than generative.
+
+*What does that mean in practice?*
+
+Our models do not invent information, speculate about missing details, or generate new narratives about individuals. Instead, they operate on a much narrower task: organising and cross-referencing information retrieved from public sources. In other words, the AI helps process research inputs rather than creating new claims.
+
+This distinction is important for several reasons:
+
+1. *It reduces the risk of hallucination.* Generative systems are prone to producing plausible but incorrect statements. In Development, this may adversely influence relationship management or fundraising strategy — an unacceptable risk.
+
+2. *It preserves the role of human oversight.* By limiting the AI’s remit to only structuring data and resolving identities, rather than generating novel claims, each outputted claim can be cited with a real source/sources. These can then easily be verified by a human, if desired.
+
+This restrictive use of AI at **AlmaReach** compared to more flexible deep research models may sound subtle, but it is fundamental to maximising transparency, accuracy and accountability within our system.
+
+### Development Research: AI Demystified #6 — Identity Resolution
+
+Link: https://almareach.co.uk/blog#ai-demystified-6
+
+One of the most important challenges in Development research is a simple one: *are we looking at the right person?*
+
+Names alone are rarely enough to confirm identity. Alumni may share common names, change roles, move countries, or appear differently across public records and online sources.
+
+At **AlmaReach**, we approach identity resolution by cross-referencing signals and claims across multiple sources. When information is gathered, our system evaluates how different data points align. Professional roles, education history, geographic location, organisational affiliations, and other contextual indicators are compared across sources to determine whether they refer to the same individual.
+
+Sometimes we require strict matching, confirming clear identifiers such as exact name matches, or known employers and locations. Other times we allow for ‘fuzzy’ matching, recognising variations in job titles and name formatting. By combining these approaches, our system can either reinforce a match or flag inconsistencies that suggest the data may belong to someone else. This, ingesting large quantities of information and identifying inconsistencies and coherence, is where AI shines.
+
+The goal is not to make definitive claims automatically. Instead, we build a holistic confidence assessment based on how strongly the available signals align across independent sources.
+
+This allows researchers to review the evidence quickly, understand why a match has been suggested, and make an informed decision about whether the identity is correct.
+
+### Development Research: AI Demystified #7 — Complacency in AI
+
+Link: https://almareach.co.uk/blog#ai-demystified-7
+
+In Development research, we often hear teams express hesitation when it comes to adopting AI. But here's the thing: they’re already using it, sometimes unconsciously... without unlocking its full potential.
+
+Some teams have already integrated AI into their workflows. The risk? Complacency. Teams may feel they’ve “tried” AI and don’t see the need for further adoption. However, with the incredible speed at which it is improving, it’s easy to get left behind, and to not use the technology to its fullest capability.
+
+*AI is not “One-Size-Fits-All”*
+
+With the proliferation of diverse applications of AI, especially over the last year, it is naturally the case that some products are more relevant to Development than others. Early adopters in alumni settings may be using more general purpose AI technology, which is now far outperformed by specially tailored solutions.
+
+*Human Expertise Still Matters*
+
+AI doesn’t replace human insight, it complements it. By adopting AI in the right way, teams can reduce manual workloads, enhance data accuracy, freeing up time for deeper, more strategic thinking. The goal is to use AI to accelerate the research process, not replace it. A complacency driven by a fear of technological ‘replacement’ can thus hinder broader thinking in teams.
+
+### Development Research: AI Demystified #8 — Human-in-the-Loop Oversight
+
+Link: https://almareach.co.uk/blog#ai-demystified-8
+
+AI can be a powerful tool, but without human oversight, it’s easy for things to go wrong. This is especially true in Development research, where accuracy and context are critical. That’s why at **AlmaReach**, we believe in keeping a “human in the loop” at all times.
+
+Our AI systems don’t make autonomous final decisions. While AI helps gather data, cross-reference sources, and organise information, all final judgments are made by human researchers. This ensures that each step is monitored, and every claim is backed by a verifiable source.
+
+*Why is this Important?*
+
+First, it reduces the risk of errors or “hallucinations” in the data. AI might suggest a certain approach, but the final call is made by an expert who knows the context.
+
+Second, it preserves transparency and accountability. Every action, search, and data retrieval is logged and traceable, so teams can trust the outputs and verify every step of the process, and go back to examine them in future.
+
+By keeping humans in the loop, AI tools can enhance research without replacing the critical thinking and expertise that drives it.
+
+### Development Research: AI Demystified #9 — Bias and Fairness in AI
+
+Link: https://almareach.co.uk/blog#ai-demystified-9
+
+AI systems hold the promise of transforming how we conduct research, but their effectiveness depends on how fairly and accurately they process data. One of the biggest challenges with AI is bias. In Development research, where trust and integrity are paramount, bias can have serious consequences.
+
+At **AlmaReach**, we take proactive steps to minimise bias in our AI systems. Here’s how we approach fairness:
+
+1. *Data Diversity:* We ensure that the datasets our bespoke models work with are diverse and representative. AI can only be as fair as the data it's trained on, so we focus on using comprehensive, balanced sources that reflect the wide range of individuals and contexts we work with in Development research.
+
+2. *Bias Monitoring:* We actively monitor our systems for potential biases in decision-making. Our AI processes, from identity resolution to alumni analytics, are evaluated statistically to ensure they don’t unfairly favour or disadvantage any group or individual.
+
+3. *Transparency and Accountability:* Our AI models are designed to be transparent in their decision-making processes. Each data point comes with a clear record of its sources, ensuring that any potential bias can be traced and addressed by researchers.
+
+AI’s role in Development research should enhance fairness, not hinder it. By actively managing bias and maintaining oversight, we ensure that our AI systems help rather than harm the research process.
+
+### Development Research: AI Demystified #10 — The Future of AI in Development
+
+Link: https://almareach.co.uk/blog#ai-demystified-10
+
+As in most fields, AI’s capabilities for Development are evolving incredibly fast. It’s now only scratching the surface of what will be possible.
+
+*Our piece of the puzzle*
+
+Our focus is on data enrichment and analytics for alumni research with AI. Reams of public data are just waiting to be tapped. Greater understanding of alumni bases, allowing for more precise targeting of communications, events, and fundraising strategy, benefits institutions and alumni alike.
+
+*Where next?*
+
+But it doesn’t stop there. Predictive analytics powered by AI will increasingly forecast specific alumni behavior, allowing teams to proactively engage with the right alumni at the right moments. This will be possible on an industrial scale.
+
+With AI’s continued advancement, its role in alumni relations will only expand. Now is the time to harness that power, rather than to fall behind.
+
+*What remains*
+
+Rather than displacing the human touch in Development, AI will allow it to emerge front-and-centre once again. The provision of more sophisticated data insights, as well as the automation of routine tasks, will free up time for the meaningful, personal interactions that lie at the core of our work. That is not replicable by AI.
+
+Instead of fearing the imposition of this technology, we should instead approach it optimistically. It’s an exciting time for the industry. Unparalleled in recent decades, it offers a genuine chance to amplify our efforts, and to more deeply connect with alumni, freed from the uncertainties that have hindered Development for too long.

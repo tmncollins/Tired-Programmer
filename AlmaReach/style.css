@@ -529,7 +529,8 @@ img { max-width: 100%; }
   letter-spacing: 0.02em;
 }
 
-.pcard-head h3 { font-size: 1.12rem; color: var(--ink); }
+.pcard-head h3,
+.pcard-head .pcard-name { font-size: 1.12rem; color: var(--ink); font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
 .pcard-head p { font-size: 0.85rem; color: var(--muted); line-height: 1.35; }
 
 .pcard-conf {
@@ -1024,6 +1025,7 @@ img.openmoji { width: 40px; height: 40px; }
 
 .tool-card:hover::after { background: var(--violet); color: var(--white); border-color: var(--violet); }
 .tool-card:hover h4 { color: var(--violet); }
+.tool-card:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
 
 .tool-modal {
   position: fixed;
@@ -1081,7 +1083,8 @@ img.openmoji { width: 40px; height: 40px; }
 
 .tool-modal-close:hover { color: var(--violet); }
 
-.tool-modal h2 { font-size: 1.7rem; margin-bottom: 14px; }
+.tool-modal h2,
+.tool-modal h3 { font-size: 1.7rem; margin-bottom: 14px; }
 .tool-modal p { color: var(--muted); }
 
 .tool-modal ul { list-style: none; margin-top: 20px; }
@@ -2164,7 +2167,8 @@ img.openmoji { width: 40px; height: 40px; }
 
 .blog-page { padding: 72px 0 96px; background: var(--tint); }
 
-.blog-page center h1 { font-size: clamp(1.8rem, 3.4vw, 2.4rem); margin-bottom: 8px; }
+.blog-page center h1,
+.blog-page center .series-title { font-size: clamp(1.8rem, 3.4vw, 2.4rem); margin-bottom: 8px; }
 .blog-page center p { color: var(--muted); max-width: 640px; margin: 0 auto 8px; }
 
 .blog-header { text-align: center; margin-bottom: 56px; }

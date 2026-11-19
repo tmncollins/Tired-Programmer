@@ -1,0 +1,33 @@
+# AlmaReach
+
+> AlmaReach Ltd provides specialist alumni, donor and prospect research for development, fundraising and alumni-relations teams. From anything that identifies a person (a name and organisation, an email address, a LinkedIn profile), it builds a profile from public sources, rates giving capacity, and cites every source. Processing is only conducted under the client's documented lawful basis.
+
+Key facts:
+
+- Services: 01 Profile Enrichment & Rating; 02 List & Database Creation; 03 Cross-Referencing; 04 Basic Wealth Screening; 05 Custom research.
+- Who it is for: development offices and alumni teams in education, fundraising teams at charities, and alumni teams at companies.
+- Sources: publicly available information only (for example public web pages, Companies House, the Charity Commission and professional registries). No private databases or credential-protected content.
+- Every profile carries an identity-confidence score, and every claim is given with its source.
+- Prices are published in GBP. Profile Enrichment & Rating is banded per person: first 100 at £3.00, 101-500 at £2.00, 501-8,000 at £1.50, 8,001-30,000 at £1.25, 30,000+ at £1.10. Each band is charged at its own rate. Monthly packages: 250 people for £400, 500 for £750, 1,000 for £1,100 per month (terms and a minimum spend apply).
+- Process: tell us what you need; proposal of work (scope, timeline, price); optional trial on a sample of your data; full run; results and walkthrough.
+- Contact: support@almareach.co.uk (general), privacy@almareach.co.uk (privacy). Enquiry form: https://almareach.co.uk/#contact
+- The example profiles and the demo video on the site use synthetic data: the people, organisations and figures in them are fictional.
+
+## Pages
+
+- [Home](https://almareach.co.uk/): services, who we help, how it works, research tools, demo video
+- [Pricing](https://almareach.co.uk/pricing): every price, monthly research packages, trials, subscriptions and longer-term agreements
+- [About](https://almareach.co.uk/about): why AlmaReach was built, how the research works, principles, founders
+- [Data Privacy & GDPR](https://almareach.co.uk/gdpr): data handling, public sources only, no personal data kept after processing, individuals' rights
+- [FAQ](https://almareach.co.uk/faq): data sources, outputs, analytics, pricing, privacy, opt-outs, AI model training
+- [Blog](https://almareach.co.uk/blog): "Research Tools: Inside AlmaReach" and "Development Research: AI Demystified" series
+
+## Policies
+
+- [Privacy policy (PDF)](https://almareach.co.uk/assets/documents/privacy-policy.pdf)
+- [AI policy (PDF)](https://almareach.co.uk/assets/documents/ai-policy.pdf)
+
+## Optional
+
+- [Full site text](https://almareach.co.uk/llms-full.txt): every page above as one Markdown file
+- [LinkedIn](https://www.linkedin.com/company/almareach)
