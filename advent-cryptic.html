@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Advent Cryptic</title>
+<meta name="description" content="A Christmas cryptic crossword with one new clue each day from 1 to 25 December.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%231f3a2e'/%3E%3Crect x='2' y='2' width='5' height='5' fill='%23fff'/%3E%3Crect x='9' y='2' width='5' height='5' fill='%23b4232a'/%3E%3Crect x='2' y='9' width='5' height='5' fill='%23b4232a'/%3E%3Crect x='9' y='9' width='5' height='5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+[hidden]{display:none!important}
+/* Layout: advent strip on top; grid left, clues right; one column on phones. */
+:root{
+  --paper:#f7f8f5; --ink:#1c2420; --muted:#5d6a63; --rule:#c9d2cc;
+  --cell:#ffffff; --block:#1f3a2e; --holly:#b4232a; --pine:#2f6b4f; --gold:#b8862b;
+  --hl-entry:#dcebe2; --hl-cell:#f6d77a; --wrong:#b4232a; --on-accent:#ffffff;
+  --f-display:"Young Serif", Georgia, serif;
+  --f-body:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#111916; --ink:#e7ece9; --muted:#9aa8a0; --rule:#2c3a33;
+  --cell:#1b2621; --block:#05090a; --holly:#e2585f; --pine:#7cc49c; --gold:#e0b45a;
+  --hl-entry:#24402f; --hl-cell:#7a6420; --wrong:#ff7a80; --on-accent:#0b100e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#111916; --ink:#e7ece9; --muted:#9aa8a0; --rule:#2c3a33;
+  --cell:#1b2621; --block:#05090a; --holly:#e2585f; --pine:#7cc49c; --gold:#e0b45a;
+  --hl-entry:#24402f; --hl-cell:#7a6420; --wrong:#ff7a80; --on-accent:#0b100e; color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.45}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 48px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;
+  border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:16px}
+h1{font-family:var(--f-display);font-weight:400;font-size:clamp(1.7rem,4vw,2.4rem);margin:0;text-wrap:balance}
+h1 span{color:var(--holly)}
+.meta{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-variant-numeric:tabular-nums}
+.banner{margin:0 0 16px;padding:10px 14px;border-left:3px solid var(--gold);background:var(--cell);max-width:70ch}
+.days{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:4px;margin-bottom:24px}
+@media (max-width:760px){.days{grid-template-columns:repeat(13,minmax(0,1fr))}}
+.day{all:unset;box-sizing:border-box;aspect-ratio:1;display:flex;align-items:center;justify-content:center;
+  font-family:var(--f-mono);font-size:.78rem;font-variant-numeric:tabular-nums;border:1px solid var(--rule);color:var(--muted);border-radius:2px}
+.day.open{border-color:var(--pine);color:var(--ink);cursor:pointer;background:var(--cell)}
+.day.open:hover{background:var(--hl-entry)}
+.day.today{background:var(--holly);border-color:var(--holly);color:var(--on-accent)}
+.day.solved{background:var(--pine);border-color:var(--pine);color:var(--on-accent)}
+.day:focus-visible{outline:2px solid var(--holly);outline-offset:2px}
+.layout{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:32px;align-items:start}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}}
+.board{position:sticky;top:max(12px,env(safe-area-inset-top,0px))}
+@media (max-width:900px){.board{position:static}}
+.grid{display:grid;grid-template-columns:repeat(15,1fr);aspect-ratio:1;max-width:100%;background:var(--block);border:2px solid var(--block);gap:1px;touch-action:manipulation}
+.c{position:relative;background:var(--cell)} .c.b{background:var(--block)}
+.c input{all:unset;box-sizing:border-box;width:100%;height:100%;text-align:center;caret-color:transparent;
+  font-family:var(--f-body);font-weight:600;font-size:clamp(.8rem,2.6vw,1.3rem);text-transform:uppercase;color:var(--ink);cursor:pointer;padding-top:6%}
+.c.e{background:var(--hl-entry)} .c.cur{background:var(--hl-cell)}
+.c.x input{color:var(--wrong)} .c.ok input{color:var(--pine)}
+.c .n{position:absolute;top:1px;left:2px;font-family:var(--f-mono);font-weight:500;font-size:clamp(.42rem,1.2vw,.62rem);line-height:1;color:var(--muted);pointer-events:none}
+.c input:focus-visible{outline:2px solid var(--holly);outline-offset:-2px}
+.current{margin-top:12px;min-height:3em;padding:10px 12px;border-left:3px solid var(--holly);background:var(--cell)}
+.current b{font-family:var(--f-mono);font-size:.85rem;margin-right:6px;color:var(--holly)}
+.locked{color:var(--muted);font-style:italic}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+button{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;
+  background:transparent;color:var(--ink);border:1px solid var(--rule);padding:8px 12px;cursor:pointer;border-radius:2px}
+button:hover{border-color:var(--ink)} button:focus-visible{outline:2px solid var(--holly);outline-offset:2px}
+button.warn{color:var(--holly);border-color:var(--holly)}
+button:disabled{opacity:.5;cursor:default}
+.status{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);margin-top:8px;min-height:1.2em}
+.clues{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:560px){.clues{grid-template-columns:1fr}}
+h2{font-family:var(--f-display);font-weight:400;font-size:1.25rem;margin:0 0 8px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.solve li{display:grid;grid-template-columns:2.6em 1fr;gap:4px;padding:5px 6px;cursor:pointer;border-radius:2px}
+.solve li:hover{background:var(--hl-entry)} .solve li.on{background:var(--hl-cell)}
+.solve li .k{font-family:var(--f-mono);font-size:.82rem;padding-top:2px;color:var(--muted)}
+.solve li.done .t{color:var(--muted)} .solve li.right .k{color:var(--pine)}
+.solve li .t .tag{font-family:var(--f-mono);font-size:.72rem;color:var(--gold);margin-left:6px;white-space:nowrap}
+.foot{margin-top:28px;padding-top:12px;border-top:1px solid var(--rule);font-size:.9rem;color:var(--muted);max-width:65ch}
+  border:1px solid var(--rule);border-radius:2px;padding:6px 8px;resize:none;overflow:hidden;min-height:2.3em}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="application/json" id="puzzle">{"clues":{"A:1,1":{"day":23,"e":"6","h":"7c02491ef642be855bb972130abc7655244476dfb48ffd5b049750712ea4c8e7","t":"Supervisor without a crib"},"A:1,8":{"day":4,"e":"6","h":"9a464718341ab8c5e6f9614de0de5bc2e46047133d6d2af819ce45057e5da1ef","t":"Kill, reportedly, with deer-powered vehicle"},"A:11,0":{"day":18,"e":"8","h":"01bea137023c6c8616d00c819bbcfa9ab6b42dbcb4c28e657e89474ea2a74e3e","t":"News bulletin daughter of journalist observed"},"A:11,9":{"day":1,"e":"6","h":"f6bb2651c85a55f08af3ade9e8b26cfb8d45d8bc033e7fa29b4e68eb62b79215","t":"Commercial outlet for the run-up to Christmas"},"A:13,1":{"day":14,"e":"6","h":"ee3917723487aff034302f3d7ce025ac677b3331e6b3c6f25f9bb6f7a58c8091","t":"King in verse corrupted by host"},"A:13,8":{"day":22,"e":"6","h":"cb4d60a985d4bc9227087246c6c493742cc46880d3f5700cc8bf2d8942a4f401","t":"Resolve legal dispute after Stinging Plant's leader changes direction"},"A:3,0":{"day":10,"e":"6","h":"bdccb00a197b5879ac5b975bbb3c6e69d26e3566121a896b633194eb4b1fc8bd","t":"Behold air blown back after midnight hymn"},"A:3,7":{"day":16,"e":"8","h":"c14b13fc05581800c370b3661570f6bf2d50ae5c9bc24fc3d6b02358eee746e6","t":"Git rejected by worker after learner (one party in lawsuit)"},"A:5,0":{"day":6,"e":"4","h":"f400c47e9b0b4499cd901ad48379dab9c1a0ddd2684966dda09c8ece08c0589e","t":"Pipeline once filled with gas"},"A:5,5":{"day":12,"e":"10","h":"c0d7f04b852405eca8de9a71fcf03c9ffa1931a5339099c2eeebe6d08ce4eec0","t":"Found halo above Edward"},"A:7,2":{"day":20,"e":"11","h":"b7d1637c8dd4aa205aa6569b20d151bf088cd0f818dcb47496216d84a589c626","t":"Hiring process resistance confuses mine cutter"},"A:9,0":{"day":8,"e":"10","h":"b047426d347063579a205cc37e728c84c80900d1723e90f2fc62e345daed68bb","t":"Was at sea, singing door to door"},"A:9,11":{"day":3,"e":"4","h":"c4b444fdcb765a72acc7318ce1ae18f71135681e5315d786cc829ce97be9917e","t":"Dessert that's sweet & sour?"},"D:0,11":{"day":2,"e":"6","h":"94f9038b646017160e4501f6cbb6151515f981b7adbe18b21d1d0e5a810a155e","t":"Judge sits by fireside with sound of bells"},"D:0,3":{"day":9,"e":"8","h":"5cb3c5db226ef638c0bea50d3bd62936a92055af9033b843b1066b483621f66a","t":"Encroach upon one new overhanging hair"},"D:0,5":{"day":5,"e":"6","h":"10c1fb796ebd1e01955a70d40064b41174541861b598c15834bd332063abb062","t":"Messenger man mixes lard"},"D:0,9":{"day":19,"e":"8","h":"267b7ae264da7d169d43820bf6ad87b3eecfdd17b9e53f902959e64382dcbd8f","t":"Tall shoes at 9.75, for example?"},"D:1,1":{"day":15,"e":"6","h":"cd61784bb8f36409714239998dbefb612b4c178fb54caf2392d0b69e84bf5032","t":"Thought over spiced wine"},"D:1,13":{"day":13,"e":"6","h":"3793d9a9cd4586e3e7b81d5eb9cd2a0fdc1e555ddb091f3f4e8f260b27e3ce90","t":"Tracker, for example Attila, has time for hesitation"},"D:2,7":{"day":21,"e":"11","h":"9358167a1f412fdca7510ce50c40adf6e6d7dd677d371406157bd2fbf7b33d3c","t":"Grouped advertisements by secret society"},"D:7,11":{"day":24,"e":"8","h":"110f9843d58f8291f0063fa4e6fff3764bfea1c7184923ceef54e9af916a0622","t":"The birth of Jesus witnessed by short local, one time unknown"},"D:7,5":{"h":"5e7b56f4eeb7957837b4a5486cedf9b466a4ee7568cbdb52970970c88c59f424","see":"D:8,1"},"D:8,1":{"day":25,"e":"6,8","h":"abdbd70cd7d28fd479c36a98c002f59bc3c62695bbef4593ade5c564d72e7f55","t":"Soldier in special forces with leather strap for muntjac, perhaps, pulls sleigh"},"D:8,13":{"day":7,"e":"6","h":"2ea9efeffd90510189d57363cd794040d09c7bbb2e5dd08ea4102afc8b10be4d","t":"Gold angel loses litre of fruit"},"D:9,3":{"day":11,"e":"6","h":"c0731e85f73844133d82dbd57a1f266ae77fea9873d608d4eecbdeae87881658","t":"Quiet, topless, jolly... fortified wine?"},"D:9,9":{"day":17,"e":"6","h":"6fbe79b3b6970bfb168d625f11266a596be68c4597cbc05b59fc381a7fa3ddbd","t":"500 gears spin around levels"}},"grid":["###.#.###.#.###","#......#......#","#.#.#.#.#.#.#.#","......#........","#.#.#.#.#.#.#.#","....#..........","#.#.###.#.###.#","##...........##","#.###.#.###.#.#","..........#....","#.#.#.#.#.#.#.#","........#......","#.#.#.#.#.#.#.#","#......#......#","###.#.###.#.###"],"salt":"fbf267c8fe4a5618","v":1,"year":2026}</script>
+<script>
+(function(){
+const EMB=JSON.parse(document.getElementById("puzzle").textContent);
+const N=15;
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+const dirWord=d=>d==="A"?"Across":"Down";
+async function sha(s){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");}
+// entries of a grid given as 15 strings (# = block)
+function analyse(rows){
+  const W=(r,c)=>r>=0&&c>=0&&r<N&&c<N&&rows[r][c]!=="#";
+  const ents={}, nums={}, cellEnt={}; let n=0;
+  for(let r=0;r<N;r++)for(let c=0;c<N;c++){ if(!W(r,c))continue;
+    const a=!W(r,c-1)&&W(r,c+1), d=!W(r-1,c)&&W(r+1,c);
+    if(a||d) nums[r+","+c]=++n;
+    if(a){const cs=[];for(let k=c;W(r,k);k++)cs.push([r,k]);ents["A:"+r+","+c]={key:"A:"+r+","+c,d:"A",n,cells:cs};}
+    if(d){const cs=[];for(let k=r;W(k,c);k++)cs.push([k,c]);ents["D:"+r+","+c]={key:"D:"+r+","+c,d:"D",n,cells:cs};}
+  }
+  for(const e of Object.values(ents))for(const [r,c] of e.cells)(cellEnt[r+","+c]=cellEnt[r+","+c]||{})[e.d]=e.key;
+  return {W,ents,nums,cellEnt};
+}
+
+// ================= page shell =================
+const app=document.getElementById("app");
+app.innerHTML=`<div class="wrap">
+<header><h1>Advent <span>Cryptic</span></h1><div class="meta" id="hmeta"></div></header>
+<div id="solveView" class="solve">
+  <div class="banner" id="banner" hidden></div>
+  <nav class="days" id="days" aria-label="Advent days"></nav>
+  <div class="layout">
+    <section class="board">
+      <div class="grid" id="grid" aria-label="Crossword grid"></div>
+      <div class="current" id="current" aria-live="polite"></div>
+      <div class="tools"><button id="checkE">Check word</button><button id="checkA">Check open answers</button><button id="clear" class="warn">Clear my grid</button></div>
+      <div class="status" id="status"></div>
+    </section>
+    <section class="clues"><div><h2>Across</h2><ol id="A"></ol></div><div><h2>Down</h2><ol id="D"></ol></div></section>
+  </div>
+  <p class="foot">A new clue opens at midnight GMT each day from 1 to 25 December. Your answers stay in this browser only. Nobody else sees them. Tap a square to start, tap again to switch direction, and use the arrow keys to move. “Check word” tells you whether a whole answer is right without showing the solution.</p>
+</div>
+</div>`;
+const $=id=>document.getElementById(id);
+
+// ================= solver =================
+const PUZ=EMB; let S=null, previewDay=null, scur=null, sdir="A";
+let now=new Date();
+const FKEY="advent-cryptic-fill";
+let fill={}; try{fill=JSON.parse(localStorage.getItem(FKEY)||"{}")||{}}catch(e){}
+let right={}; try{right=JSON.parse(localStorage.getItem(FKEY+"-ok")||"{}")||{}}catch(e){}
+const saveFill=()=>{try{localStorage.setItem(FKEY,JSON.stringify(fill));localStorage.setItem(FKEY+"-ok",JSON.stringify(right));}catch(e){}};
+const clueOf=k=>(PUZ.clues&&PUZ.clues[k])||{};
+let seeBack={};
+const head=k=>clueOf(k).see||k;
+const group=k=>{const h=head(k); return [h].concat(seeBack[h]||[]);};
+const label=k=>group(k).map(x=>S.ents[x]?S.ents[x].n:"?").join(", ");
+// clues unlock at midnight GMT
+const dayOpen=d=>previewDay!==null?d<=previewDay:now.getTime()>=Date.UTC(PUZ.year,11,d);
+const isOpen=k=>{const c=clueOf(head(k)); return !!c.t&&!!c.day&&dayOpen(c.day);};
+const todayNum=()=>previewDay!==null?previewDay:((now.getUTCFullYear()===PUZ.year&&now.getUTCMonth()===11)?now.getUTCDate():null);
+const isRight=k=>right[k]&&right[k]===clueOf(k).h;
+const st=t=>$("status").textContent=t;
+let inputs={};
+function buildSolver(){
+  S=analyse(PUZ.grid);
+  seeBack={}; for(const k in PUZ.clues) if(PUZ.clues[k].see&&S.ents[k]) (seeBack[PUZ.clues[k].see]=seeBack[PUZ.clues[k].see]||[]).push(k);
+  $("hmeta").textContent=`One clue a day · 1–25 December ${PUZ.year}`;
+  const grid=$("grid"); grid.innerHTML=""; inputs={};
+  for(let r=0;r<N;r++)for(let c=0;c<N;c++){
+    const d=document.createElement("div"), w=S.W(r,c); d.className="c"+(w?"":" b");
+    if(w){const k=r+","+c;
+      if(S.nums[k]){const s=document.createElement("span");s.className="n";s.textContent=S.nums[k];d.appendChild(s);}
+      const i=document.createElement("input"); i.id="cell-"+r+"-"+c; i.maxLength=1; i.autocomplete="off"; i.setAttribute("autocapitalize","characters");
+      i.setAttribute("aria-label","Row "+(r+1)+" column "+(c+1)); i.value=fill[k]||"";
+      i.addEventListener("pointerdown",ev=>{ev.preventDefault(); sselect(r,c,true);});
+      i.addEventListener("focus",()=>{ if(!scur||scur[0]!==r||scur[1]!==c) sselect(r,c,false);});
+      i.addEventListener("keydown",ev=>skey(ev,r,c));
+      i.addEventListener("input",()=>{const v=(i.value.match(/[a-z]/i)||[""])[0].toUpperCase(); i.value=""; if(v) sput(r,c,v);});
+      d.appendChild(i); inputs[k]=i;}
+    grid.appendChild(d);
+  }
+  if(scur&&!S.W(...scur)) scur=null;
+  renderLists(); progress(); spaint();
+}
+const sEntAt=(r,c)=>{const m=S.cellEnt[r+","+c]; return m[sdir]||m[sdir==="A"?"D":"A"];};
+const sseq=k=>group(k).flatMap(g=>S.ents[g]?S.ents[g].cells:[]);
+function sselect(r,c,toggle,forceDir){
+  const m=S.cellEnt[r+","+c];
+  if(toggle&&scur&&scur[0]===r&&scur[1]===c&&m.A&&m.D) sdir=sdir==="A"?"D":"A";
+  else if(!m[sdir]) sdir=m.A?"A":"D";
+  if(forceDir) sdir=forceDir;
+  scur=[r,c]; inputs[r+","+c].focus(); spaint();
+}
+function clueHTML(k){
+  const h=head(k), c=clueOf(h), e=S.ents[h];
+  const title=`<b>${label(h)} ${dirWord(e.d)}</b>`;
+  if(!c.t) return title+`<span class="locked">${c.day&&!dayOpen(c.day)?"Opens on "+c.day+" December.":"Clue coming soon."}</span>`;
+  if(!isOpen(h)) return title+`<span class="locked">Opens on ${c.day||"?"} December.</span>`;
+  return title+`${esc(c.t)} (${esc(c.e||e.cells.length)})`;
+}
+function spaint(){
+  document.querySelectorAll("#grid .c.e,#grid .c.cur").forEach(x=>x.classList.remove("e","cur"));
+  document.querySelectorAll(".solve li.on").forEach(x=>x.classList.remove("on"));
+  if(!scur){$("current").innerHTML='<span class="locked">Tap a square or an open clue to start.</span>';return;}
+  const k=sEntAt(...scur);
+  for(const [r,c] of sseq(k)) inputs[r+","+c].parentNode.classList.add("e");
+  inputs[scur.join(",")].parentNode.classList.add("cur");
+  for(const g of group(k)){const li=document.querySelector(`.solve li[data-key="${g}"]`); if(li) li.classList.add("on");}
+  $("current").innerHTML=clueHTML(k);
+}
+function sstep(delta){
+  const s=sseq(sEntAt(...scur)), i=s.findIndex(([r,c])=>r===scur[0]&&c===scur[1]), j=i+delta;
+  if(j>=0&&j<s.length){const [r,c]=s[j]; scur=[r,c]; inputs[r+","+c].focus(); spaint();}
+}
+function touched(r,c){ inputs[r+","+c].parentNode.classList.remove("x","ok"); const m=S.cellEnt[r+","+c]; for(const d in m) for(const g of group(m[d])) delete right[g]; }
+function sput(r,c,v){const k=r+","+c; fill[k]=v; inputs[k].value=v; touched(r,c); saveFill(); progress(); sstep(1);}
+function skey(ev,r,c){
+  const k=r+","+c, mv={ArrowLeft:[0,-1,"A"],ArrowRight:[0,1,"A"],ArrowUp:[-1,0,"D"],ArrowDown:[1,0,"D"]}[ev.key];
+  if(mv){ev.preventDefault(); if(S.cellEnt[k][mv[2]]&&sdir!==mv[2]){sdir=mv[2];spaint();return;}
+    let rr=r+mv[0],cc=c+mv[1]; while(rr>=0&&cc>=0&&rr<N&&cc<N&&!S.W(rr,cc)){rr+=mv[0];cc+=mv[1];}
+    if(S.W(rr,cc)) sselect(rr,cc,false); return;}
+  if(ev.key==="Backspace"){ev.preventDefault(); if(fill[k]){delete fill[k];inputs[k].value="";touched(r,c);} else {sstep(-1); const q=scur.join(","); if(fill[q]){delete fill[q]; inputs[q].value=""; touched(...scur);}} saveFill(); progress(); return;}
+  if(ev.key===" "){ev.preventDefault(); sselect(r,c,true); return;}
+  if(/^[a-z]$/i.test(ev.key)&&!ev.metaKey&&!ev.ctrlKey&&!ev.altKey){ev.preventDefault(); sput(r,c,ev.key.toUpperCase());}
+}
+const heads=()=>Object.values(S.ents).filter(e=>!clueOf(e.key).see).sort((a,b)=>a.n-b.n||a.d.localeCompare(b.d));
+function renderLists(){
+  for(const d of ["A","D"]){
+    const ol=$(d); ol.innerHTML="";
+    for(const e of Object.values(S.ents).filter(x=>x.d===d).sort((a,b)=>a.n-b.n)){
+      const c=clueOf(e.key), li=document.createElement("li"); li.dataset.key=e.key;
+      let txt;
+      if(c.see){ const t=S.ents[c.see]; txt=t?`See ${t.n}`:""; }
+      else if(!c.t) txt=`<span class="locked">${c.day&&!dayOpen(c.day)?"Opens "+c.day+" Dec":"Clue coming soon"}</span>`;
+      else if(isOpen(e.key)) txt=`${esc(c.t)} (${esc(c.e||e.cells.length)})`+(todayNum()===c.day?'<span class="tag">TODAY</span>':"");
+      else txt=`<span class="locked">Opens ${c.day?c.day+" Dec":"later"}</span>`;
+      li.innerHTML=`<span class="k">${c.see?e.n:label(e.key)}</span><span class="t">${txt}</span>`;
+      li.addEventListener("click",()=>{const h=head(e.key), [r,cc]=S.ents[h].cells[0]; sselect(r,cc,false,S.ents[h].d);});
+      ol.appendChild(li);
+    }
+  }
+  const strip=$("days"); strip.innerHTML="";
+  const byDay={}; for(const e of heads()){const c=clueOf(e.key); if(c.day&&!byDay[c.day]) byDay[c.day]=e.key;}
+  const t=todayNum();
+  for(let d=1;d<=25;d++){
+    const b=document.createElement("button"); b.className="day"; b.textContent=d; const k=byDay[d];
+    const open=dayOpen(d)&&k&&!!clueOf(k).t;
+    if(open){ b.classList.add("open"); b.setAttribute("aria-label",`${d} December: ${label(k)} ${dirWord(S.ents[k].d)}`);
+      b.addEventListener("click",()=>{const [r,c]=S.ents[k].cells[0]; sselect(r,c,false,S.ents[k].d);}); }
+    else { b.disabled=true; b.setAttribute("aria-label",`${d} December: opens later`); }
+    if(open&&isRight(k)) b.classList.add("solved"); else if(open&&d===t) b.classList.add("today");
+    strip.appendChild(b);
+  }
+  const first=Date.UTC(PUZ.year,11,1), banner=$("banner");
+  if(previewDay===null&&now<first){ const days=Math.ceil((first-now)/864e5);
+    banner.hidden=false; banner.textContent=`The first clue opens at midnight GMT on 1 December ${PUZ.year}. ${days} day${days===1?"":"s"} to go. The grid is ready for you now.`; }
+  else if(previewDay!==null){ banner.hidden=false; banner.textContent=`Preview: the puzzle as it will look on ${previewDay} December. Only you see this.`; }
+  else banner.hidden=true;
+}
+function progress(){
+  for(const e of heads()){ const li=document.querySelector(`.solve li[data-key="${e.key}"]`); if(!li)continue;
+    li.classList.toggle("done",sseq(e.key).every(([r,c])=>fill[r+","+c])); li.classList.toggle("right",!!isRight(e.key)); }
+}
+async function checkKeys(keys){
+  let good=0,bad=0,partial=0;
+  for(const h of keys){
+    let ok=true, full=true;
+    for(const p of group(h)){ const e=S.ents[p]; const w=e.cells.map(([r,c])=>fill[r+","+c]||"").join("");
+      if(w.length<e.cells.length){full=false;continue;}
+      if(await sha(PUZ.salt+p+w)!==clueOf(p).h) ok=false; }
+    if(!full){partial++; continue;}
+    for(const [r,c] of sseq(h)) inputs[r+","+c].parentNode.classList.add(ok?"ok":"x");
+    if(ok){right[h]=clueOf(h).h;good++;} else {delete right[h];bad++;}
+  }
+  saveFill(); renderLists(); progress(); spaint(); return {good,bad,partial};
+}
+$("checkE").onclick=async()=>{
+  if(!scur) return st("Select a word first.");
+  const h=head(sEntAt(...scur)); if(!isOpen(h)) return st("That clue has not opened yet.");
+  const r=await checkKeys([h]);
+  st(r.partial?"Fill every square of the word first.":r.good?"Correct!":"Not quite. The word is shown in red.");
+};
+$("checkA").onclick=async()=>{
+  const open=heads().filter(e=>isOpen(e.key)).map(e=>e.key);
+  if(!open.length) return st("No clues have opened yet.");
+  const r=await checkKeys(open);
+  st(`${r.good} right, ${r.bad} not right yet, ${r.partial} not finished, out of ${open.length} open clue${open.length===1?"":"s"}.`);
+};
+let sArmed=false;
+$("clear").onclick=ev=>{const b=ev.currentTarget;
+  if(!sArmed){sArmed=true;b.textContent="Tap again to clear";setTimeout(()=>{sArmed=false;b.textContent="Clear my grid";},3000);return;}
+  sArmed=false;b.textContent="Clear my grid"; fill={}; right={}; saveFill(); buildSolver(); st("Your grid is cleared.");};
+buildSolver();
+
+// Unlock the next clue at midnight GMT without a reload, and catch up after sleep or a background tab.
+const utcDay=t=>Math.floor(t.getTime()/864e5);
+function refreshDay(){
+  const before=utcDay(now); now=new Date();
+  if(utcDay(now)!==before){ renderLists(); progress(); spaint(); }
+  schedule();
+}
+let tick=null;
+function schedule(){
+  const n=new Date(), next=Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()+1);
+  clearTimeout(tick); tick=setTimeout(refreshDay,Math.min(next-n.getTime()+1000,36e5));
+}
+schedule();
+document.addEventListener("visibilitychange",()=>{ if(!document.hidden) refreshDay(); });
+window.addEventListener("focus",refreshDay);
+})();
+</script>
+</body>
+</html>
